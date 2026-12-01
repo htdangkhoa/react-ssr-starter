@@ -59,7 +59,7 @@
     "axios": "^0.26.0",
     "compression": "^1.7.4",
     "helmet": "^5.0.2",
-    "html-minifier": "^4.0.0",
+    "html-minifier": "^5.5.0",
     "prop-types": "^15.8.1",
     "pure-http": "^3.3.1",
     "react": "^17.0.2",
